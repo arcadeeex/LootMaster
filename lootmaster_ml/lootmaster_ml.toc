@@ -1,0 +1,14 @@
+## Interface: 30300
+## Title: LootMaster - |cFFFF8080ML|r
+## Author: <Сила соли>
+## Version: 1.0.0
+## Notes: Full loot distributing system - Master Looter. Players can disable this safely.
+## X-Category: Guild
+## RequiredDeps: lootmaster
+## OptionalDeps: EPGP, CT_RaidTracker,CT RaidTracker 1.5 (modded by Eris)
+## DefaultState: Enabled
+## LoadOnDemand: 0
+lootmaster_ml.lua
+lootmaster_ml_ui.lua
+lootmaster_options_buttonwidget.lua
+lootmaster_options.lua
